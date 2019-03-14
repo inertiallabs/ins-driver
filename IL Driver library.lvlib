@@ -13,7 +13,9 @@
 		<Item Name="Converters" Type="Folder">
 			<Item Name="1byte_u.vi" Type="VI" URL="../Configure/Converters/Format conv.llb/1byte_u.vi"/>
 			<Item Name="2byte_i.vi" Type="VI" URL="../Configure/Converters/Format conv.llb/2byte_i.vi"/>
+			<Item Name="2byte_Temper_SensorsF.vi" Type="VI" URL="../Configure/Converters/Format conv.llb/2byte_Temper_SensorsF.vi"/>
 			<Item Name="2byte_u.vi" Type="VI" URL="../Configure/Converters/Format conv.llb/2byte_u.vi"/>
+			<Item Name="2byte_Vinp&amp;Vdd_SensorsF.vi" Type="VI" URL="../Configure/Converters/Format conv.llb/2byte_Vinp&amp;Vdd_SensorsF.vi"/>
 			<Item Name="4byte_i.vi" Type="VI" URL="../Configure/Converters/Format conv.llb/4byte_i.vi"/>
 			<Item Name="8byte_i.vi" Type="VI" URL="../Configure/Converters/Format conv.llb/8byte_i.vi"/>
 		</Item>
