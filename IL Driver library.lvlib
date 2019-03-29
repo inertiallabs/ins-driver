@@ -32,9 +32,9 @@
 		</Item>
 		<Item Name="6 bytes to parsing.vi" Type="VI" URL="../Configure/6 bytes to parsing.vi"/>
 		<Item Name="Data output .vi" Type="VI" URL="../Configure/Data output .vi"/>
-		<Item Name="FullOutputDataFormat_Sollo.vi" Type="VI" URL="../../../../Users/Engineer/Desktop/FullOutputDataFormat_Sollo.vi"/>
 		<Item Name="Init time.vi" Type="VI" URL="../Configure/Init time.vi"/>
 		<Item Name="KG&amp;KA.vi" Type="VI" URL="../Configure/KG&amp;KA.vi"/>
+		<Item Name="ReadPRM.vi" Type="VI" URL="../Configure/ReadPRM.vi"/>
 		<Item Name="Time counter.vi" Type="VI" URL="../Configure/Time counter.vi"/>
 		<Item Name="Write comand Start read.vi" Type="VI" URL="../Configure/Write comand Start read.vi"/>
 		<Item Name="Write comand Stop read.vi" Type="VI" URL="../Configure/Write comand Stop read.vi"/>
