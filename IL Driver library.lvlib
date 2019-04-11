@@ -10,7 +10,7 @@
 
 </Property>
 	<Item Name="Config" Type="Folder">
-		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
+		<Property Name="NI.LibItem.Scope" Type="Int">1</Property>
 		<Item Name="Converters" Type="Folder">
 			<Item Name="1byte_u.vi" Type="VI" URL="../Configure/Converters/Format conv.llb/1byte_u.vi"/>
 			<Item Name="2byte_i.vi" Type="VI" URL="../Configure/Converters/Format conv.llb/2byte_i.vi"/>
@@ -44,7 +44,7 @@
 		<Item Name="Write comand Stop read.vi" Type="VI" URL="../Configure/Write comand Stop read.vi"/>
 	</Item>
 	<Item Name="Utility" Type="Folder">
-		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
+		<Property Name="NI.LibItem.Scope" Type="Int">1</Property>
 		<Item Name="Heading_indicate.ctl" Type="VI" URL="../Utility/Heading_indicate.ctl"/>
 		<Item Name="Horizon.vi" Type="VI" URL="../Utility/Horizon.vi"/>
 	</Item>
