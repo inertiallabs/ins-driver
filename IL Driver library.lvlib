@@ -10,6 +10,7 @@
 
 </Property>
 	<Item Name="Config" Type="Folder">
+		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
 		<Item Name="Converters" Type="Folder">
 			<Item Name="1byte_u.vi" Type="VI" URL="../Configure/Converters/Format conv.llb/1byte_u.vi"/>
 			<Item Name="2byte_i.vi" Type="VI" URL="../Configure/Converters/Format conv.llb/2byte_i.vi"/>
@@ -30,6 +31,9 @@
 			<Item Name="INS QPVT.vi" Type="VI" URL="../Configure/Formats/INS Format data.llb/INS QPVT.vi"/>
 			<Item Name="INS Sensors.vi" Type="VI" URL="../Configure/Formats/INS Format data.llb/INS Sensors.vi"/>
 		</Item>
+		<Item Name="GlobalVariable" Type="Folder">
+			<Item Name="Global1.vi" Type="VI" URL="../Configure/GlobalVeriables/Global1.vi"/>
+		</Item>
 		<Item Name="6 bytes to parsing.vi" Type="VI" URL="../Configure/6 bytes to parsing.vi"/>
 		<Item Name="Data output .vi" Type="VI" URL="../Configure/Data output .vi"/>
 		<Item Name="Init time.vi" Type="VI" URL="../Configure/Init time.vi"/>
@@ -39,8 +43,9 @@
 		<Item Name="Write comand Start read.vi" Type="VI" URL="../Configure/Write comand Start read.vi"/>
 		<Item Name="Write comand Stop read.vi" Type="VI" URL="../Configure/Write comand Stop read.vi"/>
 	</Item>
-	<Item Name="Data" Type="Folder"/>
 	<Item Name="Utility" Type="Folder">
+		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
+		<Item Name="Heading_indicate.ctl" Type="VI" URL="../Utility/Heading_indicate.ctl"/>
 		<Item Name="Horizon.vi" Type="VI" URL="../Utility/Horizon.vi"/>
 	</Item>
 </Library>

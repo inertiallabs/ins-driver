@@ -13,7 +13,7 @@
 		<Property Name="server.vi.callsEnabled" Type="Bool">true</Property>
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
-		<Item Name="IL Driver Library.lvlib" Type="Library" URL="../IL Driver Library.lvlib"/>
+		<Item Name="IL Driver library.lvlib" Type="Library" URL="../IL Driver Library.lvlib"/>
 		<Item Name="INS_Driver_v1.10.vi" Type="VI" URL="../INS_Driver_v1.10.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
